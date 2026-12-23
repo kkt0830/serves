@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Serves — AI 실험 검토</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="data.js"></script>
+  <script defer src="review.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="workspace">
+    <aside class="sidebar" aria-label="워크스페이스 메뉴">
+      <div class="brand"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><div><strong>Serves</strong><small>AI 실험 워크스페이스</small></div></div>
+      <div class="side-group"><span class="side-label">프로젝트</span><div id="projects"></div><button class="side-button add-project" data-action="new-project"><span aria-hidden="true">＋</span> 새 프로젝트</button></div>
+      <nav class="side-group" aria-label="프로젝트 탐색">
+        <span class="side-label">워크스페이스</span>
+        <button class="side-button" data-view="overview"><span class="side-icon" aria-hidden="true">▦</span> 프로젝트 개요</button>
+        <button class="side-button" data-view="hypotheses"><span class="side-icon" aria-hidden="true">◇</span> 가설</button>
+        <button class="side-button" data-view="runs"><span class="side-icon" aria-hidden="true">≡</span> 실행 기록</button>
+        <button class="side-button" data-view="compare"><span class="side-icon" aria-hidden="true">◫</span> 기준선 비교</button>
+        <button class="side-button" data-view="history"><span class="side-icon" aria-hidden="true">☷</span> 결정 이력</button>
+      </nav>
+      <div class="side-footer"><span class="status-dot"></span><div><strong>로컬 워크스페이스</strong><small>프로토타입 v0.1</small></div></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><div id="breadcrumb" class="breadcrumb"></div><button class="button secondary compact" data-action="import"><span aria-hidden="true">↑</span> 실행 가져오기</button></header>
+      <div class="content" id="content"></div>
+    </main>
+  </div>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+  <div id="notification" class="notification" role="status"></div>
+</body>
+</html>
